@@ -1,5 +1,10 @@
 {
   "entity": {
+    "button": {
+      "change_filter": {
+        "default": "mdi:air-filter"
+      }
+    },
     "climate": {
       "flexit_bacnet": {
         "state_attributes": {

@@ -26,6 +26,11 @@
         "name": "Air filter polluted"
       }
     },
+    "button": {
+      "change_filter": {
+        "name": "Change filter"
+      }
+    },
     "climate": {
       "flexit_bacnet": {
         "state_attributes": {
@@ -133,6 +138,9 @@
     }
   },
   "exceptions": {
+    "change_filter": {
+      "message": "Failed to reset the air filter operating time."
+    },
     "not_ready": {
       "message": "Timeout while connecting to {ip}."
     },
